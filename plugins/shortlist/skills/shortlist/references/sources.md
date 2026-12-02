@@ -15,8 +15,6 @@
 1. Настройки → «Коннекторы» → подключи «Google Drive», войди в Google.
 2. Укажи папку с резюме.
 
-Гайд: https://guides.labopsai.pro/google-workspace-claude
-
 **ChatGPT:** В настройках проекта найди раздел с приложениями/подключениями и добавь
 Google Drive [проверить: точное расположение зависит от версии].
 
@@ -37,7 +35,7 @@ Google Drive [проверить: точное расположение зави
 ### Google Таблица
 
 Скопируй итоговую таблицу из чата в Google Таблицы.
-Или подключи коннектор Google Drive — гайд: https://guides.labopsai.pro/google-workspace-claude
+Или подключи коннектор Google Drive
 
 ### Папка с PDF резюме
 
