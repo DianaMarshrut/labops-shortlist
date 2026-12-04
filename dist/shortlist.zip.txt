@@ -1,4 +1,4 @@
-sha256 8785328e6cb21121a9138759c2b72115335dfd8b9b31e1ebd6465a23c9d37bce
+sha256 b1b0e222818fa18d7aeed7561960f4262d8ca982b011b0514eea1762ca2ece39
 shortlist/SKILL.md
 shortlist/references/sources.md
 shortlist/templates/shortlist.html
